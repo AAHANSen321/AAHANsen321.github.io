@@ -1,9 +1,16 @@
-const Phone_Length = 10;
-const Round_Delay = 2000;
-const Visible_Time = 1000;
-const Hit_Time = 100;
-const display = document.querySelector('#phone-display');
-const undoButton = document.querySelector('#undo-btn');
-const status = document.querySelector('#status');
+const phoneNumber = document.querySelector('#phone-display');
+const undoNumber = document.querySelector('undo-btn');
+const note = document.querySelector('#undo-btn');
+const board = document.querySelectorAll('#game-board.hole');
+const buttons = [];
+const phoneNumberLength = 10;
+const cooldown = 2000;
+const roundTime = 1000;
+const clickTime = 180;
 
+let number = '';
+let newRoundTimer;
+let hideTimer;
+
+const clickTimer = [];
 
