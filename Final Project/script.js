@@ -45,3 +45,33 @@ note.textContent = 'Number added! please use Undo if you want to fix the last di
 
  }
 }
+
+function numberHole(i) {
+    clearTimeout(clickTimer[i]);
+    board[i].classList.remove('is-up', 'is-whacked');
+    buttons[i].disabled = true;
+}
+
+
+function hideNumbers(){
+    clearTimeout(hideTimer);
+
+    for (let i = 0; i < board.length; i++){
+
+    }
+}
+
+function beginRound() {
+    clearTimeout(newRoundTimer);
+    hideNumbers();
+    if (number.length === phoneNumberLength){
+       return;
+    }
+
+    const freeSpot = [];
+    const freeNumbers = [0,1,2,3,4,5,6,7,8,9]
+
+    for (let i = 0; i < board,length; i++){
+        
+    }
+}
