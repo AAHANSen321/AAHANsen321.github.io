@@ -1,1 +1,100 @@
 
+
+*{
+    margin: 0;
+    padding: 0;
+
+    box-sizing: border-box;
+}
+
+/* Picking out text sizes, colors,spacing people will see in the web page */
+body {
+    font-family: 'Text me One', sans-serif;
+    font-size: 1.1rem;
+    line-height: 1.6;
+
+    background-color: #1E1633;
+    color: #F6ECDD;
+}
+
+h1, h2 {
+    font-family: 'Anta' sans-serif;
+    font-weight: 400;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+/* Picking out the text design for the title */
+
+h1{
+    font-family: 'Anta' sans serif;
+
+    font-size: 3rem;
+
+    font-weight: 400;
+
+    text-align: center;
+
+    color: #b79ced;
+}
+
+/* Turns my 4 page links into a navigation bar. 
+One centered row, no bullet points.*/
+
+nav ul {
+    display: flex;
+
+    justify-content: center;
+    flex-wrap: wrap;
+
+    gap: 1.5 rem;
+
+    list-style-type: none;
+
+    padding: 1rem 0;
+
+    border-top: 2px solid #B79CED;
+    border-bottom: 2px solid #b79ced;
+}
+
+p {
+    margin-bottom: 1.5rem;
+}
+
+strong {
+    color: #f7d46b;
+}
+
+small {
+    font-size: 0.85rem;
+}
+
+/* Chanages the design of all my link text to orange with no underline to make the webpage look nicer.*/
+
+a {
+    color: #F2994A;
+}
+
+a strong{
+    color: #F2994A;
+}
+
+/* Will change how the page will look like if the user views the BTU website on a phone.*/
+
+@media (max-width: 600px){
+    body{
+        padding: 1rem;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+
+    nav ul{
+        flex-directions:colum;
+    }
+}
