@@ -15,23 +15,19 @@ body {
 
     background-color: #1E1633;
     color: #F6ECDD;
-}
-
-h1, h2 {
-    font-family: 'Anta' sans-serif;
-    font-weight: 400;
-}
-
-.container {
     max-width: 1000px;
     margin: 0 auto;
     padding: 2rem;
 }
 
+
+
+
+
 /* Picking out the text design for the title */
 
 h1{
-    font-family: 'Anta' sans serif;
+    font-family: 'Anta' sans-serif;
 
     font-size: 3rem;
 
@@ -56,9 +52,12 @@ nav ul {
     list-style-type: none;
 
     padding: 1rem 0;
+    margin-bottom: 2rem;
 
     border-top: 2px solid #B79CED;
     border-bottom: 2px solid #b79ced;
+
+    gap: 1.5rem;
 }
 
 p {
@@ -77,11 +76,10 @@ small {
 
 a {
     color: #F2994A;
+    text-decoration: none;
 }
 
-a strong{
-    color: #F2994A;
-}
+
 
 /* Will change how the page will look like if the user views the BTU website on a phone.*/
 
