@@ -27,7 +27,7 @@ body {
 /* Picking out the text design for the title */
 
 h1{
-    font-family: 'Anta' sans-serif;
+    font-family: 'Anta', sans-serif;
 
     font-size: 3rem;
 
@@ -42,12 +42,15 @@ h1{
 One centered row, no bullet points.*/
 
 nav ul {
+
+
+
     display: flex;
 
     justify-content: center;
     flex-wrap: wrap;
 
-    gap: 1.5 rem;
+    gap: 1.5rem;
 
     list-style-type: none;
 
@@ -69,11 +72,20 @@ strong {
 
 small {
     font-size: 0.85rem;
+    img{
+        font-size: 0.85rem;
+    }
+
+    .banner {
+        width: 50%;
+        height: auto;
+        display: block;
+        margin: 0 auto 2rem auto;
+    }
 }
 
 
 /* Creates the lines of each section in the website with the HOW,WHEN WHAT description.*/
-small {
     .row{
         display:flex;
         gap: 2rem;
@@ -81,9 +93,9 @@ small {
         padding: 2rem 0;
         border-top: 2px solid #B79CED;
         border-bottom: 2px solid #b79ced;
-
+}
         .row img {
-            width: 40%;
+            width: 5%;
             height: auto;
         }
 
@@ -91,13 +103,17 @@ small {
             font-family: 'Anta', sans-serif;
             font-size: 2rem;
         }
-    }
-}
+
+
 /* Changes the design of all my link text to orange with no underline to make the webpage look nicer.*/
 
 a {
     color: #F2994A;
     text-decoration: none;
+}
+
+a strong {
+    color: #F2994A;
 }
 
 
