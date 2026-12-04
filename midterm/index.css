@@ -57,7 +57,6 @@ nav ul {
     border-top: 2px solid #B79CED;
     border-bottom: 2px solid #b79ced;
 
-    gap: 1.5rem;
 }
 
 p {
@@ -72,7 +71,29 @@ small {
     font-size: 0.85rem;
 }
 
-/* Chanages the design of all my link text to orange with no underline to make the webpage look nicer.*/
+
+/* Creates the lines of each section in the website with the HOW,WHEN WHAT description.*/
+small {
+    .row{
+        display:flex;
+        gap: 2rem;
+        margin-bottom: 2rem;
+        padding: 2rem 0;
+        border-top: 2px solid #B79CED;
+        border-bottom: 2px solid #b79ced;
+
+        .row img {
+            width: 40%;
+            height: auto;
+        }
+
+        .question {
+            font-family: 'Anta', sans-serif;
+            font-size: 2rem;
+        }
+    }
+}
+/* Changes the design of all my link text to orange with no underline to make the webpage look nicer.*/
 
 a {
     color: #F2994A;
@@ -97,5 +118,12 @@ a {
         align-items: center;
         gap: 0.5rem;
 
+    }
+
+    .row{
+        flex-direction: column;
+    }
+    .row img{
+        width: 100%;
     }
 }
