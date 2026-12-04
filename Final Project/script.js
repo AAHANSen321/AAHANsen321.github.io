@@ -37,7 +37,7 @@ if (number.length === 0) {
 }
 if (number.length === phoneNumberLength){
 phoneNumber.classicList.remove('is-complete');
-note.textContent = 'Number added! please use Undo if you want to fix the last digit.';
+note.textContent = 'Number added! please use Undo if you want to remove the last digit.';
 } else{
     phoneNumber.classList.remove('is-complete');
     note.textContent = 'Whack a digit!' + number.length +
