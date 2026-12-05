@@ -1,0 +1,47 @@
+body {
+    font-family: 'Text Me One', sans-serif;
+    font-size: 1.1rem;
+    line-height: 1.6;
+    background-color: #1E1633;
+    color: #F6ECDD;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+h1 {
+    font-family: 'Anta', sans-serif;
+    font-size: 3rem;
+    font-weight: 400;
+    text-align: center;
+    color: #B79CED;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    list-style-type: none;
+    padding: 1rem 0;
+    margin-bottom: 2rem;
+    border-top: 2px solid #B79CED;
+    border-bottom: 2px solid #B79CED;
+}
+
+strong {
+    color: #F7D46B;
+}
+
+small {
+    font-size: 0.85rem;
+}
+
+a {
+    color: #F2994A;
+    text-decoration: none;
+}
+
+a strong {
+    color: #F2994A;
+}
