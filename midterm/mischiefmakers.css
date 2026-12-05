@@ -25,6 +25,21 @@ h1 {
     color: #B79CED;
 }
 
+h2 {
+    font-family: 'Anta', sans-serif;
+    font-size: 2rem;
+    font-weight: 400;
+    color:#F7D46B;
+    margin-top: 3rem;
+    margin-bottom: 0.5rem;
+}
+
+.center {
+    text-align: center;
+}
+
+
+
 nav ul {
     display: flex;
     justify-content: center;
