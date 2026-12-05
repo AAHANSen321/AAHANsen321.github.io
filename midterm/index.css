@@ -85,6 +85,7 @@ strong {
 
 small {
     font-size: 0.85rem;
+    }
     img{
         max-width: 100%;
         height: auto;
@@ -92,14 +93,16 @@ small {
 
     .banner {
         display: block;
-        margin: 0 auto.2 rem auto;
+        margin: 0 auto 2rem auto;
     }
-}
+
 
 
 /* Creates the lines of each section in the website with the HOW,WHEN WHAT description.*/
     .row{
         display:flex;
+        align-items: center;
+        text-align: left;
         gap: 2rem;
         margin-bottom: 2rem;
         padding: 2rem 0;
@@ -107,7 +110,7 @@ small {
         border-bottom: 2px solid #b79ced;
 }
         .row img {
-            width: 5%;
+            width: 40%;
             height: auto;
         }
 
