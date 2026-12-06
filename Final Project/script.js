@@ -18,7 +18,7 @@ const clickTimer = [];
 for (let i = 0; i < board.length; i++) {
     buttons[i] = board[i].querySelector('.digit');
     buttons[i].addEventListener('click',function () {
-            hitNumbers[i];
+            hitNumber(i);
     });
 }
 
@@ -32,7 +32,7 @@ function numberLayout() {
         text = text + '_';
     }
 
-phoneNumber.value = '(' + text.slice(0, 3) + ')' +
+phoneNumber.value = ')' + text.slice(0, 3) + ')' +
 text.slice(3,6) + '-' + text.slice(6);
 
 if (number.length === 0) {
@@ -41,12 +41,12 @@ if (number.length === 0) {
     undoNumber.disabled = false;
 }
 if (number.length === phoneNumberLength){
-phoneNumber.classicList.remove('is-complete');
+phoneNumber.classList.add('is-complete');
 note.textContent = 'Number added! please use Undo if you want to remove the last digit.';
 } else{
     phoneNumber.classList.remove('is-complete');
-    note.textContent = 'Whack a digit!' + number.length +
-    ' of ' + phoneNumberLength + 'digits entered.';
+    note.textContent = 'Whack a digit! ' + number.length +
+    ' of ' + phoneNumberLength + ' digits entered.';
     submitnumber.disabled = true;
 
  }
@@ -61,7 +61,7 @@ function numberHole(i) {
     board[i].classList.remove('is-up', 'is-whacked');
     buttons[i].disabled = true;
     buttons[i].tabIndex = -1;
-    buttons[1].setAttribute('aria-hidden', 'true');
+    buttons[i].setAttribute('aria-hidden', 'true');
 }
 
 // When the timer is up all the numbers will go down
@@ -70,7 +70,7 @@ function hideNumbers(){
     clearTimeout(hideTimer);
 
     for (let i = 0; i < board.length; i++){
-
+     numberHole(i);
     }
 }
 
@@ -85,7 +85,7 @@ function beginRound() {
     const freeSpot = [];
     const freeNumbers = [0,1,2,3,4,5,6,7,8,9];
 
-    for (let i = 0; i < board,length; i++){
+    for (let i = 0; i < board.length; i++){
         freeSpot.push(i);
     }
     rounded = performance.now() + roundTime;
@@ -108,4 +108,58 @@ function beginRound() {
     }
     hideTimer = setTimeout(hideNumbers,roundtime);
     newroundtimer = setTimeout(beginround, cooldown);
-}
+
+
+    // Once the user has entered 10 digits, the numbers stop popping up from the grid. 
+    // If a user clicks too late, or numbers that are not clicked will be ignored.
+    // When a User hits a number on time, the number will be added in the phone number.
+    function hitNumber(i) {
+        if (buttons[i].disabled || number.length ===
+            phoneNumberLength){
+                return;
+            }
+
+            buttons[i].disabled = true;
+
+            number = number + buttons[i].textContent;
+            numberLayout();
+
+            if (number.length === phoneNumberLength){
+                clearTimeout(newRoundTimer);
+                hideNumbers();    
+            }else{
+               board[i].classList.add('is-whacked');
+
+               clickTimer[i] = setTimeout(function () {
+                numberHole(i);
+
+                }, clickTime);
+               }
+            }
+
+// This is the undo button, this will will make sure the undo button is disabled 
+// when the players phone number has less then 10 digits.
+
+undoNumber.addEventListener('click', functon() {
+    if (number.length === 0){
+       return;
+    }
+// When the user clikcs undo, the last digit will be removed from the phone number.
+// First it checks to see if the number has 10 digits.
+// With 10 digits, the numbers will stop popping up.
+// One the user clicks udno the digits will pop back right up since it will be less then 10.
+
+
+let wasFinished = number.length === phoneNumberLength
+number = number.slice(0, -1);
+number = number.slice(0,-1);
+numberLayout();
+
+If (wasFinished){
+    beginRound();
+    }
+});
+
+numberLayout();
+begingRound();
+
