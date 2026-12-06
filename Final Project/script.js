@@ -165,9 +165,15 @@ numberLayout();
 // This is when a play clicks submit, it will give a message saying the number was sent.
 
 submitnumber.addEventListener('click', function (){
-    note.textContent = 'Thank you ' + phoneNumber.value + ' was submitted. '
+    let submitted = phoneNumber.value;
+    number = '';
+    numberLayout();
+    beginRound();
+    note.textContent = 'Thank you, ' + submitted + ' was submitted. '
 
 });
 
 beginRound();
+
+
 
