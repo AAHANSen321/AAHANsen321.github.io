@@ -32,7 +32,7 @@ function numberLayout() {
         text = text + '_';
     }
 
-phoneNumber.value = ')' + text.slice(0, 3) + ')' +
+phoneNumber.value = '(' + text.slice(0, 3) + ')' +
 text.slice(3,6) + '-' + text.slice(6);
 
 if (number.length === 0) {
@@ -43,6 +43,7 @@ if (number.length === 0) {
 if (number.length === phoneNumberLength){
 phoneNumber.classList.add('is-complete');
 note.textContent = 'Number added! please use Undo if you want to remove the last digit.';
+submitnumber.disabled = false;
 } else{
     phoneNumber.classList.remove('is-complete');
     note.textContent = 'Whack a digit! ' + number.length +
@@ -96,7 +97,7 @@ function beginRound() {
         freeSpot.splice(position, 1);
         position = Math.floor(Math.random() * freeNumbers.length);
         let digit = freeNumbers[position];
-        freenumbers.splice(position, 1);
+        freeNumbers.splice(position, 1);
         buttons[hole].textContent = String(digit);
         buttons[hole].dataset.digit = String(digit);
         buttons[hole].disabled = false;
@@ -161,7 +162,12 @@ if (wasFinished){
 
 numberLayout();
 
-// This is whe
+// This is when a play clicks submit, it will give a message saying the number was sent.
+
+submitnumber.addEventListener('click', function (){
+    note.textContent = 'Thank you ' + phoneNumber.value + ' was submitted. '
+
+});
 
 beginRound();
 
