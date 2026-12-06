@@ -88,15 +88,15 @@ function beginRound() {
     for (let i = 0; i < board.length; i++){
         freeSpot.push(i);
     }
-    rounded = performance.now() + roundTime;
+    
 
     for (let count = 0; count < 3; count++) {
-        let position = Math.floor(Math.random() * freeNumbers.length);
-        let hole = freespot[position];
-        freespot.splice(position, 1);
-        position = Math.floor(Math.random() * freenumbers.length);
-        let digit = freenumbers[position];
-        freenumbers.splice[position, 1];
+        let position = Math.floor(Math.random() * freeSpot.length);
+        let hole = freeSpot[position];
+        freeSpot.splice(position, 1);
+        position = Math.floor(Math.random() * freeNumbers.length);
+        let digit = freeNumbers[position];
+        freenumbers.splice(position, 1);
         buttons[hole].textContent = String(digit);
         buttons[hole].dataset.digit = String(digit);
         buttons[hole].disabled = false;
@@ -106,9 +106,9 @@ function beginRound() {
         board[hole].classList.add('is-up');
 
     }
-    hideTimer = setTimeout(hideNumbers,roundtime);
-    newroundtimer = setTimeout(beginround, cooldown);
-
+    hideTimer = setTimeout(hideNumbers,roundTime);
+    newRoundTimer = setTimeout(beginRound, cooldown);
+}
 
     // Once the user has entered 10 digits, the numbers stop popping up from the grid. 
     // If a user clicks too late, or numbers that are not clicked will be ignored.
@@ -140,7 +140,7 @@ function beginRound() {
 // This is the undo button, this will will make sure the undo button is disabled 
 // when the players phone number has less then 10 digits.
 
-undoNumber.addEventListener('click', functon() {
+undoNumber.addEventListener('click', function() {
     if (number.length === 0){
        return;
     }
@@ -152,14 +152,13 @@ undoNumber.addEventListener('click', functon() {
 
 let wasFinished = number.length === phoneNumberLength
 number = number.slice(0, -1);
-number = number.slice(0,-1);
 numberLayout();
 
-If (wasFinished){
+if (wasFinished){
     beginRound();
     }
 });
 
 numberLayout();
-begingRound();
+beginRound();
 
