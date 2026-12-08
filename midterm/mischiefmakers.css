@@ -38,6 +38,41 @@ h2 {
     text-align: center;
 }
 
+h3 {
+    font-family: 'Anta', sans-serif;
+    font-size: 1.4rem;
+    font-weight: 400;
+    color: #B79CED;
+    margin-top: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+img {
+    max-width: 50%;
+    height: auto;
+}
+
+p {
+    margin-bottom: 1.5rem;
+}
+
+ul {
+    margin-bottom: 2rem;
+    padding-left: 1.5rem;
+}
+
+.person {
+    margin-bottom: 2rem;
+    padding: 2rem 0;
+    border-top: 2px solid #B79CED;
+    border-bottom: 2px solid #B79CED;
+}
+
+.person img {
+    display: block;
+    margin-bottom: 1rem;
+}
+
 
 
 nav ul {
