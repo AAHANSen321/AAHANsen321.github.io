@@ -9,7 +9,6 @@ const phoneNumberLength = 10;
 const cooldown = 2500;
 const roundTime = 1800;
 const clickTime = 180;
-
 let number = '';
 let newRoundTimer;
 let hideTimer;
@@ -162,6 +161,7 @@ if (wasFinished){
 });
 
 numberLayout();
+newgame.style.display = 'none';
 
 // This is when a play clicks submit, it will give a message saying the number was sent.
 
