@@ -167,14 +167,31 @@ newgame.style.display = 'none';
 
 submitnumber.addEventListener('click', function (){
     let submitted = phoneNumber.value;
-    number = '';
-    numberLayout();
-    beginRound();
+    undoNumber.disabled = true;
+    submitnumber.disabled = true;
+    newgame.style.display = 'block';
     note.textContent = 'Thank you, ' + submitted + ' was submitted. '
 
 });
 
+
+
+newgame.addEventListener('click', function (){
+
+number = '';
+numberLayout();
 beginRound();
+newgame.style.display = 'none';
+
+
+
+});
+
+beginRound();
+
+
+
+
 
 
 
