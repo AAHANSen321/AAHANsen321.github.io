@@ -33,18 +33,30 @@ h2 {
     margin-top: 3rem;
     margin-bottom: 0.5rem;
 }
+    p {
+        margin-bottom: 1.5rem;
+    }
+
+    ul {
+        margin-bottom: 2rem;
+        padding-left: 1.5rem;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .banner {
+        display: block;
+        margin: 0 auto 2rem auto;
+    }
+
 
 .center {
     text-align: center;
 }
 
-.center {
-    text-align: center;
-}
-
-.center {
-    text-align: center;
-}
 
 nav ul {
     display: flex;
