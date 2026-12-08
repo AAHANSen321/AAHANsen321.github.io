@@ -5,8 +5,8 @@ const board = document.querySelectorAll('#game-board .hole');
 const submitnumber = document.querySelector('#submit-btn')
 const buttons = [];
 const phoneNumberLength = 10;
-const cooldown = 2000;
-const roundTime = 1000;
+const cooldown = 2500;
+const roundTime = 1800;
 const clickTime = 180;
 
 let number = '';
